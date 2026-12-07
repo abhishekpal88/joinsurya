@@ -26,7 +26,7 @@
     }
     .cta-emerald-btn {
       background: linear-gradient(90deg, #10f09e 0%, #09d68a 55%, #06c27b 100%);
-      box-shadow: 0 10px 30px -6px rgba(16, 240, 158, 0.45);
+      box-shadow: 0 8px 24px -6px rgba(16, 240, 158, 0.45);
     }
     .cta-emerald-btn:hover {
       filter: brightness(1.06);
@@ -93,25 +93,25 @@
     fbq('init', window.META_PIXEL_ID);
   </script>
 </head>
-<body class="min-h-screen text-slate-100 antialiased overflow-x-hidden flex flex-col items-center justify-center bg-[#030507]">
+<body class="min-h-[100dvh] text-slate-100 antialiased overflow-x-hidden flex flex-col items-center justify-center bg-[#030507]">
   <!-- Meta Pixel Noscript Fallback -->
   <noscript>
     <img height="1" width="1" style="display:none"
       src="https://www.facebook.com/tr?id=1581255587143253&ev=PageView&noscript=1" alt="" />
   </noscript>
 
-  <!-- ================= MAIN MOBILE-FIRST CONTAINER ================= -->
-  <div class="relative w-full min-h-screen sm:min-h-0 sm:my-5 sm:max-w-[430px] sm:rounded-[30px] sm:border sm:border-white/10 sm:shadow-2xl emerald-glow-bg overflow-hidden flex flex-col justify-between">
+  <!-- ================= SINGLE-SCREEN MOBILE-FIRST CONTAINER ================= -->
+  <div class="relative w-full min-h-[100dvh] sm:min-h-0 sm:my-3 sm:max-w-[410px] sm:rounded-[28px] sm:border sm:border-white/10 sm:shadow-2xl emerald-glow-bg overflow-hidden flex flex-col justify-between">
 
     <!-- Top Live Market Ticker Bar -->
-    <div class="w-full border-b border-white/10 bg-[#0b1015]/90 py-2 overflow-hidden text-[11px] font-semibold tracking-wide">
-      <div class="ticker-track gap-6 px-4">
-        <div class="flex items-center gap-6 shrink-0">
+    <div class="w-full border-b border-white/10 bg-[#0b1015]/90 py-1.5 overflow-hidden text-[10px] font-semibold tracking-wide shrink-0">
+      <div class="ticker-track gap-5 px-3">
+        <div class="flex items-center gap-5 shrink-0">
           <span class="text-emerald-400">NIFTY 24,812 ▲ 0.62%</span>
           <span class="text-rose-400">SENSEX 81,240 ▼ 0.14%</span>
           <span class="text-emerald-400">BANKNIFTY 53,190 ▲ 0.48%</span>
         </div>
-        <div class="flex items-center gap-6 shrink-0" aria-hidden="true">
+        <div class="flex items-center gap-5 shrink-0" aria-hidden="true">
           <span class="text-emerald-400">NIFTY 24,812 ▲ 0.62%</span>
           <span class="text-rose-400">SENSEX 81,240 ▼ 0.14%</span>
           <span class="text-emerald-400">BANKNIFTY 53,190 ▲ 0.48%</span>
@@ -119,105 +119,104 @@
       </div>
     </div>
 
-    <!-- Main Body Content -->
-    <div class="flex-1 flex flex-col items-center text-center px-5 pt-6 pb-5">
+    <!-- Compact Single-Screen Body Content -->
+    <div class="flex-1 flex flex-col items-center justify-evenly text-center px-4 py-2.5">
 
-      <!-- Subtle Pixel Debugger Trigger (Top Right) -->
-      <div class="w-full flex justify-end mb-2">
-        <button id="topPixelBtn" type="button"
-          class="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-950/60 px-2.5 py-1 text-[10px] font-semibold text-emerald-300 hover:bg-emerald-900/60 transition">
+      <!-- Top Row: Status + Pixel Pill -->
+      <div class="w-full flex items-center justify-between">
+        <span class="text-[10px] font-semibold text-emerald-400/90 flex items-center gap-1">
           <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          ACTIVE NOW
+        </span>
+        <button id="topPixelBtn" type="button"
+          class="inline-flex items-center gap-1 rounded-full border border-emerald-500/30 bg-emerald-950/60 px-2.5 py-0.5 text-[10px] font-semibold text-emerald-300 hover:bg-emerald-900/60 transition">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
           Pixel: <span id="topEventCount">0</span>
         </button>
       </div>
 
-      <!-- Center Logo Icon Box -->
-      <a id="logoTelegramBtn"
-        href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
-        target="_blank" rel="noopener noreferrer"
-        aria-label="MarketEdge Telegram"
-        class="flex h-16 w-16 items-center justify-center rounded-2xl border border-emerald-500/25 bg-[#0d1616] shadow-lg shadow-emerald-950/50 hover:scale-105 transition">
-        <svg class="h-8 w-8" viewBox="0 0 32 32" fill="none">
-          <defs>
-            <linearGradient id="chartGrad" x1="4" y1="24" x2="28" y2="8" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#10b981"/>
-              <stop offset="60%" stop-color="#34d399"/>
-              <stop offset="100%" stop-color="#a855f7"/>
-            </linearGradient>
-          </defs>
-          <path d="M5 22 L12 15 L17 19 L27 9" stroke="url(#chartGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M21 9 H27 V15" stroke="#a855f7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
+      <!-- Center Logo + Brand -->
+      <div class="flex flex-col items-center mt-1">
+        <a id="logoTelegramBtn"
+          href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
+          target="_blank" rel="noopener noreferrer"
+          aria-label="MarketEdge Telegram"
+          class="flex h-11 w-11 items-center justify-center rounded-xl border border-emerald-500/25 bg-[#0d1616] shadow-md hover:scale-105 transition">
+          <svg class="h-6 w-6" viewBox="0 0 32 32" fill="none">
+            <defs>
+              <linearGradient id="chartGrad" x1="4" y1="24" x2="28" y2="8" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#10b981"/>
+                <stop offset="60%" stop-color="#34d399"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+            <path d="M5 22 L12 15 L17 19 L27 9" stroke="url(#chartGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 9 H27 V15" stroke="#a855f7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
 
-      <!-- Brand Title -->
-      <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-white">
-        Market<span class="text-[#10e898]">Edge</span>
-      </h1>
-      <p class="mt-1 text-[11px] font-semibold tracking-[0.22em] text-slate-400 uppercase">
-        DIGITAL WORK &amp; TRAINING
-      </p>
-
-      <!-- Active Status Pill -->
-      <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-950/60 px-3.5 py-1 text-[11px] font-bold tracking-wider text-emerald-300">
-        <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        CHANNEL ACTIVE NOW
+        <h1 class="mt-1.5 text-2xl font-extrabold tracking-tight text-white leading-none">
+          Market<span class="text-[#10e898]">Edge</span>
+        </h1>
+        <p class="mt-0.5 text-[9px] font-semibold tracking-[0.2em] text-slate-400 uppercase">
+          DIGITAL WORK &amp; TRAINING
+        </p>
       </div>
 
-      <!-- Main Headline -->
-      <h2 class="mt-5 text-[1.45rem] leading-snug font-extrabold text-white max-w-[340px]">
-        Learn &amp; start <span class="text-[#a855f7]">digital tasks from home —</span> join now
-      </h2>
+      <!-- Main Headline & Subtext -->
+      <div class="mt-1.5">
+        <h2 class="text-lg leading-snug font-extrabold text-white max-w-[320px] mx-auto">
+          Learn &amp; start <span class="text-[#a855f7]">digital tasks from home —</span> join now
+        </h2>
+        <p class="mt-1 text-xs text-slate-400 leading-snug max-w-[310px] mx-auto">
+          Simple daily tasks, free onboarding on Telegram. No hidden charges.
+        </p>
+      </div>
 
-      <!-- Subtext -->
-      <p class="mt-2.5 text-sm text-slate-400 leading-relaxed max-w-[330px]">
-        Simple daily tasks, free onboarding on Telegram. No spam, no hidden charges.
-      </p>
-
-      <!-- 2x2 Feature Cards Grid (User-click only -> Safe for Browsers & Ads) -->
-      <div class="mt-6 grid grid-cols-2 gap-3 w-full">
+      <!-- Compact 2x2 Feature Cards Grid -->
+      <div class="mt-2 grid grid-cols-2 gap-2 w-full">
         <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
           target="_blank" rel="noopener noreferrer" data-card="Zero Joining Fee"
-          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
-          <span class="text-2xl">💰</span>
-          <span class="text-xs font-bold text-white">Zero Joining Fee</span>
+          class="feature-card-btn rounded-xl border border-white/10 bg-[#0d1318] py-2.5 px-2 flex flex-col items-center justify-center gap-1 hover:border-emerald-500/40 active:scale-[0.98] transition">
+          <span class="text-lg leading-none">💰</span>
+          <span class="text-[11px] font-bold text-white">Zero Joining Fee</span>
         </a>
 
         <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
           target="_blank" rel="noopener noreferrer" data-card="Daily Task"
-          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
-          <span class="text-2xl">📋</span>
-          <span class="text-xs font-bold text-white">Daily Task</span>
+          class="feature-card-btn rounded-xl border border-white/10 bg-[#0d1318] py-2.5 px-2 flex flex-col items-center justify-center gap-1 hover:border-emerald-500/40 active:scale-[0.98] transition">
+          <span class="text-lg leading-none">📋</span>
+          <span class="text-[11px] font-bold text-white">Daily Task</span>
         </a>
 
         <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
           target="_blank" rel="noopener noreferrer" data-card="Instant Setup"
-          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
-          <span class="text-2xl">⚡</span>
-          <span class="text-xs font-bold text-white">Instant Setup</span>
+          class="feature-card-btn rounded-xl border border-white/10 bg-[#0d1318] py-2.5 px-2 flex flex-col items-center justify-center gap-1 hover:border-emerald-500/40 active:scale-[0.98] transition">
+          <span class="text-lg leading-none">⚡</span>
+          <span class="text-[11px] font-bold text-white">Instant Setup</span>
         </a>
 
         <a href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
           target="_blank" rel="noopener noreferrer" data-card="Direct Support"
-          class="feature-card-btn rounded-2xl border border-white/10 bg-[#0d1318] p-4 flex flex-col items-center justify-center gap-2 hover:border-emerald-500/40 hover:bg-[#111a20] active:scale-[0.98] transition">
-          <span class="text-2xl">🔐</span>
-          <span class="text-xs font-bold text-white">Direct Support</span>
+          class="feature-card-btn rounded-xl border border-white/10 bg-[#0d1318] py-2.5 px-2 flex flex-col items-center justify-center gap-1 hover:border-emerald-500/40 active:scale-[0.98] transition">
+          <span class="text-lg leading-none">🔐</span>
+          <span class="text-[11px] font-bold text-white">Direct Support</span>
         </a>
       </div>
 
-      <!-- 3-Column Stats Bar -->
-      <div class="mt-3.5 grid grid-cols-3 w-full rounded-2xl border border-white/10 bg-[#0d1318] py-3.5 px-2 divide-x divide-white/10">
+      <!-- Compact 3-Column Stats Bar -->
+      <div class="mt-2 grid grid-cols-3 w-full rounded-xl border border-white/10 bg-[#0d1318] py-2 px-2 divide-x divide-white/10">
         <div>
-          <div class="text-lg font-extrabold text-[#10e898]">5K+</div>
-          <div class="text-[10px] font-semibold tracking-wider text-slate-400 uppercase">MEMBERS</div>
+          <div class="text-sm font-extrabold text-[#10e898]">5K+</div>
+          <div class="text-[9px] font-semibold tracking-wider text-slate-400 uppercase">MEMBERS</div>
         </div>
         <div>
-          <div class="text-lg font-extrabold text-[#10e898]">100%</div>
-          <div class="text-[10px] font-semibold tracking-wider text-slate-400 uppercase">FREE</div>
+          <div class="text-sm font-extrabold text-[#10e898]">100%</div>
+          <div class="text-[9px] font-semibold tracking-wider text-slate-400 uppercase">FREE</div>
         </div>
         <div>
-          <div class="text-lg font-extrabold text-[#10e898]">24/7</div>
-          <div class="text-[10px] font-semibold tracking-wider text-slate-400 uppercase">UPDATES</div>
+          <div class="text-sm font-extrabold text-[#10e898]">24/7</div>
+          <div class="text-[9px] font-semibold tracking-wider text-slate-400 uppercase">UPDATES</div>
         </div>
       </div>
 
@@ -225,34 +224,31 @@
       <a id="mainTelegramBtn"
         href="https://t.me/Smartwork123452?text=Yes%20I%27m%20interested%20sir%20for%20work"
         target="_blank" rel="noopener noreferrer"
-        class="cta-emerald-btn mt-4 flex w-full items-center justify-center gap-2.5 rounded-full py-4 px-6 text-base font-extrabold text-[#04120c] transition-all duration-200">
-        <svg class="h-5 w-5 text-[#04120c]" viewBox="0 0 24 24" fill="currentColor">
+        class="cta-emerald-btn mt-2.5 flex w-full items-center justify-center gap-2 rounded-full py-3 px-5 text-sm font-extrabold text-[#04120c] transition-all duration-200">
+        <svg class="h-4 w-4 text-[#04120c]" viewBox="0 0 24 24" fill="currentColor">
           <path d="M21.94 3.45a1.25 1.25 0 0 0-1.3-.18L2.63 10.65a1.25 1.25 0 0 0 .08 2.34l4.53 1.48 1.72 5.45a1.1 1.1 0 0 0 1.84.42l2.54-2.54 4.65 3.43a1.25 1.25 0 0 0 1.96-.75l3-15.65a1.25 1.25 0 0 0-.99-1.38Zm-3.9 3.63-8.18 7.36a.75.75 0 0 0-.23.43l-.34 2.33-.99-3.13 9.74-6.99Z"/>
         </svg>
         <span>Join Telegram Channel</span>
       </a>
 
-      <!-- Safe 3-Second Connection Ready Bar (No Forced Auto-Popup) -->
-      <div class="mt-3 w-full rounded-2xl border border-white/10 bg-[#0d1318] px-4 pt-3 pb-2.5">
-        <div class="flex items-center justify-between text-xs text-slate-300 mb-2">
-          <span id="countdownText" class="mx-auto font-medium">
-            Preparing Telegram link in <strong id="countdownSec" class="text-white">3s</strong>
+      <!-- Compact 3s Ready Bar + Copy Msg -->
+      <div class="mt-2 w-full rounded-xl border border-white/10 bg-[#0d1318] px-3 py-2">
+        <div class="flex items-center justify-between text-[11px] text-slate-300 mb-1.5">
+          <span id="countdownText" class="font-medium">
+            Preparing link in <strong id="countdownSec" class="text-white">3s</strong>
           </span>
+          <button id="copyMsgBtn" type="button" class="text-[10px] font-semibold text-emerald-400 hover:underline">
+            📋 Copy Msg
+          </button>
         </div>
-        <div class="h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
+        <div class="h-1 w-full rounded-full bg-slate-800 overflow-hidden">
           <div id="countdownBar" class="h-full rounded-full bg-gradient-to-r from-[#10f09e] to-[#8b5cf6] transition-all duration-1000" style="width: 100%;"></div>
         </div>
       </div>
 
-      <!-- Secondary Copy Auto-Msg Button -->
-      <button id="copyMsgBtn" type="button"
-        class="mt-3 inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] font-semibold text-slate-300 hover:bg-white/10 transition">
-        <span>📋 Copy Auto-Msg: "Yes I'm interested sir for work"</span>
-      </button>
-
-      <!-- Disclaimer Footer -->
-      <p class="mt-4 text-[11px] leading-relaxed text-slate-500 max-w-[350px]">
-        Joining the channel is free. Results and earnings from any task can vary and are not guaranteed. Please do your own research before proceeding.
+      <!-- Compact Disclaimer -->
+      <p class="mt-1.5 text-[9.5px] leading-tight text-slate-500 max-w-[330px]">
+        Joining is free. Results vary and are not guaranteed. Please do your own research before proceeding.
       </p>
     </div>
   </div>
@@ -282,7 +278,7 @@
   </div>
 
   <!-- ================= TOAST CONTAINER ================= -->
-  <div id="toastContainer" class="fixed top-12 right-4 z-50 flex flex-col gap-2 max-w-[250px] w-full pointer-events-none"></div>
+  <div id="toastContainer" class="fixed top-10 right-4 z-50 flex flex-col gap-2 max-w-[240px] w-full pointer-events-none"></div>
 
   <script>
     (function () {
@@ -301,7 +297,7 @@
       function showToast(title, subtitle) {
         var container = document.getElementById('toastContainer');
         var el = document.createElement('div');
-        el.className = 'animate-toast pointer-events-auto rounded-xl border border-emerald-500/30 bg-[#0d1318]/95 px-3.5 py-2.5 shadow-xl backdrop-blur-md';
+        el.className = 'animate-toast pointer-events-auto rounded-xl border border-emerald-500/30 bg-[#0d1318]/95 px-3 py-2 shadow-xl backdrop-blur-md';
         el.innerHTML =
           '<div class="flex items-center gap-2 text-xs font-bold text-emerald-400">' +
             '<span class="h-2 w-2 rounded-full bg-emerald-400"></span>' +
@@ -311,7 +307,7 @@
         container.appendChild(el);
         setTimeout(function () {
           if (el.parentNode) el.parentNode.removeChild(el);
-        }, 2500);
+        }, 2400);
       }
 
       function renderPixelLog() {
@@ -399,7 +395,7 @@
             clearInterval(timerInterval);
             if (barEl) barEl.style.width = '100%';
             document.getElementById('countdownText').innerHTML =
-              '<span class="text-emerald-400 font-semibold">Ready! Tap "Join Telegram Channel" above</span>';
+              '<span class="text-emerald-400 font-semibold">Ready! Tap Join Telegram above</span>';
             document.getElementById('mainTelegramBtn').classList.add('ring-2', 'ring-emerald-300');
             return;
           }
